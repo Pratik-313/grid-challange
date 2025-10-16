@@ -36,3 +36,37 @@
     transform: rotate(360deg);
   }
 }
+
+.grid-container{
+  width: 100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: none;
+  padding: 5px;
+}
+
+.grid-container > div {
+  background-color: none;
+  border: 1px solid black;
+  border-radius: 5px;
+  height: 30px;
+  width: 30px;
+  padding: 0px;
+  cursor: pointer;
+  margin: 2px;
+}
+
+.button-container{
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+}
+.GridElement{
+  height: 100%;
+  button{
+    height: 100%;
+    width: 100%;
+  cursor: pointer;
+  }
+}
